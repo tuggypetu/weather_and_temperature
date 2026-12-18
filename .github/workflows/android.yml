@@ -29,7 +29,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
 
       - name: Lint, unit tests and debug build
-        run: ./gradlew lintDebug testDebugUnitTest assembleDebug
+        run: ./gradlew --init-script .github/ci/maven-central-mirror.gradle lintDebug testDebugUnitTest assembleDebug
 
       - name: Upload reports
         if: always()
@@ -77,7 +77,7 @@ jobs:
         run: |
           echo "$SIGNING_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/upload-keystore.jks"
           export SIGNING_STORE_FILE="$RUNNER_TEMP/upload-keystore.jks"
-          ./gradlew bundleRelease
+          ./gradlew --init-script .github/ci/maven-central-mirror.gradle bundleRelease
           rm -f "$SIGNING_STORE_FILE"
 
       - name: Upload the bundle
