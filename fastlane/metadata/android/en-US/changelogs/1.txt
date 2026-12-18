@@ -1,0 +1,1 @@
+First release: weather for any city or your location, a 24-hour and 5-day forecast, detailed conditions, and a Celsius, Fahrenheit and Kelvin converter. Light and dark themes. No ads, no tracking.

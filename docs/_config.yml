@@ -1,0 +1,5 @@
+title: Weather & Temperature
+description: Weather for any city and a temperature converter, for Android. No ads, no tracking.
+theme: jekyll-theme-primer
+exclude:
+  - PUBLISHING.md

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Horizontal padding of the scrolling content. Larger screens get more padding so that
+         the content column stays readable instead of stretching edge to edge. -->
+    <dimen name="content_padding_horizontal">16dp</dimen>
+    <dimen name="hero_corner_radius">28dp</dimen>
+</resources>
