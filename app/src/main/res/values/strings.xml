@@ -1,3 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Weather and Temperature</string>
+    <string name="app_name">Weather &amp; Temperature</string>
+
+    <!-- Navigation -->
+    <string name="title_weather">Weather</string>
+    <string name="title_converter">Converter</string>
+    <string name="action_settings">Settings</string>
+    <string name="navigate_up">Navigate up</string>
+
+    <!-- Weather screen -->
+    <string name="search_hint">Search city</string>
+    <string name="search_helper">e.g. London, or Paris, FR</string>
+    <string name="search_empty_error">Enter a city name</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="remove_recent">Remove %1$s</string>
+    <string name="empty_title">Weather for any place</string>
+    <string name="empty_message">Search for a city, or use your current location, to see the current conditions and a 5-day forecast.</string>
+    <string name="retry">Try again</string>
+    <string name="updated_at">Updated %1$s</string>
+    <string name="feels_like">Feels like %1$s</string>
+    <string name="high_low">H %1$s · L %2$s</string>
+    <string name="separator_dot">%1$s · %2$s</string>
+    <string name="coordinates">%1$s, %2$s</string>
+    <string name="not_available">—</string>
+    <string name="section_hourly">Next 24 hours</string>
+    <string name="section_daily">5-day forecast</string>
+    <string name="section_details">Details</string>
+    <string name="today">Today</string>
+    <string name="attribution">Weather data provided by OpenWeather</string>
+    <string name="forecast_unavailable">The forecast couldn\'t be loaded. Pull down to try again.</string>
+
+    <string name="detail_humidity">Humidity</string>
+    <string name="detail_dew_point">Dew point</string>
+    <string name="detail_wind">Wind</string>
+    <string name="detail_pressure">Pressure</string>
+    <string name="detail_visibility">Visibility</string>
+    <string name="detail_cloud_cover">Cloud cover</string>
+    <string name="detail_sunrise">Sunrise</string>
+    <string name="detail_sunset">Sunset</string>
+    <string name="wind_from">From the %1$s</string>
+    <string name="wind_gusts">Gusts %1$s</string>
+    <string name="detail_description">%1$s: %2$s</string>
+
+    <string name="precipitation_chance">%1$s chance of precipitation</string>
+    <string name="hourly_item_description">%1$s, %2$s, %3$s</string>
+    <string name="daily_item_description">%1$s, %2$s, low %3$s, high %4$s</string>
+
+    <!-- Weather conditions, used as descriptions of the condition icons -->
+    <string name="condition_clear">Clear</string>
+    <string name="condition_partly_cloudy">Partly cloudy</string>
+    <string name="condition_cloudy">Cloudy</string>
+    <string name="condition_overcast">Overcast</string>
+    <string name="condition_fog">Fog</string>
+    <string name="condition_showers">Showers</string>
+    <string name="condition_rain">Rain</string>
+    <string name="condition_snow">Snow</string>
+    <string name="condition_thunderstorm">Thunderstorm</string>
+
+    <!-- Errors -->
+    <string name="error_network">No internet connection. Check your connection and try again.</string>
+    <string name="error_not_found">City not found. Check the spelling or add a country code, e.g. “Paris, FR”.</string>
+    <string name="error_invalid_api_key">The weather service didn\'t accept this app\'s API key. Please try again later.</string>
+    <string name="error_missing_api_key">This build has no OpenWeather API key. See the README for how to add one.</string>
+    <string name="error_rate_limited">Too many requests right now. Please try again in a minute.</string>
+    <string name="error_server">The weather service is unavailable. Please try again later.</string>
+    <string name="error_invalid_response">The weather data couldn\'t be read. Please try again.</string>
+
+    <!-- Location -->
+    <string name="location_rationale_title">Use your location?</string>
+    <string name="location_rationale_message">Weather &amp; Temperature uses your approximate location, only when you ask, to show the weather where you are. It is sent to OpenWeather to look up the forecast and is never used in the background.</string>
+    <string name="location_permission_denied">Location permission is off. You can still search for any city.</string>
+    <string name="location_disabled">Location is turned off on this device.</string>
+    <string name="location_unavailable">Couldn\'t find your location. Try again, or search for a city.</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_not_now">Not now</string>
+    <string name="action_open_settings">Settings</string>
+    <string name="action_turn_on">Turn on</string>
+
+    <!-- Converter -->
+    <string name="converter_from">Convert from</string>
+    <string name="converter_input_hint">Temperature</string>
+    <string name="converter_results">Results</string>
+    <string name="converter_error_invalid">Enter a valid number</string>
+    <string name="converter_error_below_absolute_zero">Below absolute zero (%1$s)</string>
+    <string name="converter_presets">Common temperatures</string>
+    <string name="converter_formulas">Formulas</string>
+    <string name="converter_formula_text">°F = °C × 9/5 + 32\n°C = (°F − 32) × 5/9\nK = °C + 273.15</string>
+    <string name="unit_celsius">Celsius</string>
+    <string name="unit_fahrenheit">Fahrenheit</string>
+    <string name="unit_kelvin">Kelvin</string>
+    <string name="unit_celsius_symbol" translatable="false">°C</string>
+    <string name="unit_fahrenheit_symbol" translatable="false">°F</string>
+    <string name="unit_kelvin_symbol" translatable="false">K</string>
+    <string name="preset_freezing">Water freezes</string>
+    <string name="preset_room">Room</string>
+    <string name="preset_body">Body</string>
+    <string name="preset_boiling">Water boils</string>
+    <string name="preset_label">%1$s %2$s</string>
+    <string name="converter_result_description">%1$s: %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="pref_category_units">Units</string>
+    <string name="pref_temperature_unit">Temperature</string>
+    <string name="pref_wind_unit">Wind speed</string>
+    <string name="pref_category_appearance">Appearance</string>
+    <string name="pref_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="pref_category_privacy">Privacy</string>
+    <string name="pref_clear_history">Clear search history</string>
+    <string name="pref_clear_history_summary">Remove recent searches, the last viewed place and saved weather from this device</string>
+    <string name="clear_history_title">Clear search history?</string>
+    <string name="clear_history_message">Recent searches, the last viewed place and the saved weather report will be removed from this device.</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="history_cleared">Search history cleared</string>
+    <string name="pref_privacy_policy">Privacy policy</string>
+    <string name="pref_privacy_policy_summary">No accounts, no ads, no tracking</string>
+    <string name="pref_category_about">About</string>
+    <string name="pref_weather_data">Weather data</string>
+    <string name="pref_weather_data_summary">Provided by OpenWeather (openweathermap.org)</string>
+    <string name="pref_licenses">Open-source licenses</string>
+    <string name="pref_source_code">Source code</string>
+    <string name="pref_version">Version</string>
+    <string name="no_browser">No app found to open this link</string>
+
+    <string name="unit_temperature_celsius">Celsius (°C)</string>
+    <string name="unit_temperature_fahrenheit">Fahrenheit (°F)</string>
+    <string name="unit_wind_kmh">Kilometres per hour (km/h)</string>
+    <string name="unit_wind_ms">Metres per second (m/s)</string>
+    <string name="unit_wind_mph">Miles per hour (mph)</string>
+    <string name="unit_wind_kn">Knots (kn)</string>
+
+    <string name="licenses_message"><![CDATA[
+<p>This app is built with the following open-source software, all licensed under the
+<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>:</p>
+<p>• AndroidX libraries (Activity, AppCompat, Core, Fragment, Lifecycle, Preference, SwipeRefreshLayout)<br/>
+• Material Components for Android<br/>
+• Material Design icons (search, location, settings and others)</p>
+<p>Weather data is provided by <a href="https://openweathermap.org">OpenWeather</a> under the
+<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence.</p>
+]]></string>
+
+    <string name="privacy_policy_message"><![CDATA[
+<p><b>Last updated: 17 December 2026</b></p>
+<p>Weather &amp; Temperature has no accounts, no ads and no analytics or tracking. Nothing is sent to the developer, and no data is sold or shared for advertising. The only data that leaves your device is what is needed to look up the weather, as described below.</p>
+<p><b>What the app sends</b><br/>
+To show the weather, the app sends a request to OpenWeather (openweathermap.org) over an encrypted connection. The request contains either the city name you searched for or, only if you tap “Use my location” and allow it, your approximate location rounded to about 1 km. Your location is read once, when you ask, and never in the background. Like any internet request, it also reveals your IP address to OpenWeather. Nothing else about you or your device is sent.</p>
+<p><b>What stays on your device</b><br/>
+Up to five recent searches, the last place you viewed and the last weather report are saved only on your device, so the app can show them when it starts. You can delete them at any time in Settings → Clear search history, or by uninstalling the app. If Android backup is on, your unit and theme settings can be included in your device backup; your searches and locations are not.</p>
+<p><b>OpenWeather</b><br/>
+OpenWeather handles weather requests under its own privacy policy: <a href="https://openweather.co.uk/privacy-policy">openweather.co.uk/privacy-policy</a>.</p>
+<p><b>Children</b><br/>
+The app is not directed at children and does not knowingly collect personal information from anyone.</p>
+<p><b>Contact</b><br/>
+Questions? Open an issue at <a href="https://github.com/tuggypetu/weather_and_temperature/issues">github.com/tuggypetu/weather_and_temperature</a>.</p>
+]]></string>
 </resources>

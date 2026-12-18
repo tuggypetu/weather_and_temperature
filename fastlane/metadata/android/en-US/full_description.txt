@@ -1,0 +1,31 @@
+Weather & Temperature shows the weather for any city in the world and converts temperatures between Celsius, Fahrenheit and Kelvin. It is small, fast and private: no account, no ads and no tracking.
+
+Weather for any place
+• Search for any city, or use your approximate location with one tap
+• Current temperature, "feels like", and today's high and low
+• Forecast for the next 24 hours, in 3-hour steps
+• 5-day forecast with the chance of rain or snow
+• Humidity, dew point, wind speed and direction, gusts, pressure, visibility, cloud cover, sunrise and sunset
+• Times are shown in the local time of the place you are looking at
+• Recent searches are one tap away, and the last report appears as soon as you open the app
+• Pull down to refresh
+
+Temperature converter
+• Converts between Celsius, Fahrenheit and Kelvin as you type
+• Quick references: water freezing and boiling, room and body temperature
+• Warns you when a temperature is below absolute zero
+• Shows the formulas, if you want to work it out yourself
+
+Your units, your look
+• °C or °F, and km/h, m/s, mph or knots, with sensible defaults for your region
+• Light and dark themes, or follow your system setting
+• Clean Material Design for phones and tablets
+
+Private by design
+• No account, no ads, no analytics
+• Your location is only used when you ask for it, is rounded to about 1 km, and is never used in the background
+• Your search history stays on your device, and you can clear it at any time
+
+Weather data provided by OpenWeather (openweathermap.org).
+
+Source code: github.com/tuggypetu/weather_and_temperature

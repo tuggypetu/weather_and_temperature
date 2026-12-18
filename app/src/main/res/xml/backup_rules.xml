@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 11 and lower: back up the settings (units and theme) only. The search history
+    (history.xml) and the cached weather never leave the device.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <exclude domain="sharedpref" path="history.xml" />
+</full-backup-content>

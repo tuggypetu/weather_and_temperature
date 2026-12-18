@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scroll_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    tools:context=".converter.ConverterFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/content_padding_horizontal"
+        android:paddingTop="8dp"
+        android:paddingEnd="@dimen/content_padding_horizontal"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/from_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/converter_from"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/unit_toggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <Button
+                android:id="@+id/unit_celsius"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="@string/unit_celsius"
+                android:text="@string/unit_celsius_symbol" />
+
+            <Button
+                android:id="@+id/unit_fahrenheit"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="@string/unit_fahrenheit"
+                android:text="@string/unit_fahrenheit_symbol" />
+
+            <Button
+                android:id="@+id/unit_kelvin"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="@string/unit_kelvin"
+                android:text="@string/unit_kelvin_symbol" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/converter_input_hint"
+            app:endIconMode="clear_text"
+            app:suffixText="@string/unit_celsius_symbol">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:digits="0123456789.,-"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="numberSigned|numberDecimal"
+                android:maxLength="12"
+                android:maxLines="1"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/results_title"
+            style="@style/Widget.WeatherAndTemperature.SectionTitle"
+            android:text="@string/converter_results" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="?attr/materialCardViewFilledStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingVertical="8dp">
+
+                <LinearLayout
+                    android:id="@+id/row_celsius"
+                    style="@style/Widget.WeatherAndTemperature.ResultRow">
+
+                    <TextView
+                        style="@style/Widget.WeatherAndTemperature.ResultLabel"
+                        android:text="@string/unit_celsius" />
+
+                    <TextView
+                        android:id="@+id/value_celsius"
+                        style="@style/Widget.WeatherAndTemperature.ResultValue"
+                        tools:text="25 °C" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/row_fahrenheit"
+                    style="@style/Widget.WeatherAndTemperature.ResultRow">
+
+                    <TextView
+                        style="@style/Widget.WeatherAndTemperature.ResultLabel"
+                        android:text="@string/unit_fahrenheit" />
+
+                    <TextView
+                        android:id="@+id/value_fahrenheit"
+                        style="@style/Widget.WeatherAndTemperature.ResultValue"
+                        tools:text="77 °F" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/row_kelvin"
+                    style="@style/Widget.WeatherAndTemperature.ResultRow">
+
+                    <TextView
+                        style="@style/Widget.WeatherAndTemperature.ResultLabel"
+                        android:text="@string/unit_kelvin" />
+
+                    <TextView
+                        android:id="@+id/value_kelvin"
+                        style="@style/Widget.WeatherAndTemperature.ResultValue"
+                        tools:text="298.15 K" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/presets_title"
+            style="@style/Widget.WeatherAndTemperature.SectionTitle"
+            android:text="@string/converter_presets" />
+
+        <!-- Chips keep 48dp touch targets, which already leave a 16dp gap between rows. -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/preset_chips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:chipSpacingVertical="0dp" />
+
+        <TextView
+            android:id="@+id/formulas_title"
+            style="@style/Widget.WeatherAndTemperature.SectionTitle"
+            android:text="@string/converter_formulas" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="?attr/materialCardViewOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:lineSpacingMultiplier="1.3"
+                android:padding="16dp"
+                android:text="@string/converter_formula_text"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textIsSelectable="true" />
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

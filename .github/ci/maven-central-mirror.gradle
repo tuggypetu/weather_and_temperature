@@ -1,0 +1,27 @@
+// Gradle init script used by the CI workflow (./gradlew --init-script .github/ci/maven-central-mirror.gradle).
+//
+// Maven Central (repo.maven.apache.org) answers shared CI runners with "429 Too Many Requests",
+// so CI downloads Maven Central artifacts from Google's official mirror of it instead. This
+// covers both Gradle's dependency resolution and the Android runtime jars Robolectric downloads
+// while the tests run. Local builds are not affected.
+def mirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
+
+def useMirror = { repo ->
+    if (repo instanceof MavenArtifactRepository) {
+        def url = repo.url.toString()
+        if (url.startsWith('https://repo.maven.apache.org/maven2') || url.startsWith('https://repo1.maven.org/maven2')) {
+            repo.url = mirror
+        }
+    }
+}
+
+settingsEvaluated { settings ->
+    settings.pluginManagement.repositories.configureEach(useMirror)
+    settings.dependencyResolutionManagement.repositories.configureEach(useMirror)
+}
+
+allprojects {
+    tasks.withType(Test).configureEach {
+        systemProperty 'robolectric.dependency.repo.url', mirror
+    }
+}

@@ -1,10 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Material 3 colour scheme (light). The dark scheme lives in values-night/colors.xml. -->
+    <color name="md_theme_primary">#0061A4</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#D1E4FF</color>
+    <color name="md_theme_onPrimaryContainer">#001D36</color>
+    <color name="md_theme_secondary">#535F70</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D7E3F7</color>
+    <color name="md_theme_onSecondaryContainer">#101C2B</color>
+    <color name="md_theme_tertiary">#6B5778</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#F2DAFF</color>
+    <color name="md_theme_onTertiaryContainer">#251431</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+    <color name="md_theme_background">#F8F9FF</color>
+    <color name="md_theme_onBackground">#191C20</color>
+    <color name="md_theme_surface">#F8F9FF</color>
+    <color name="md_theme_onSurface">#191C20</color>
+    <color name="md_theme_surfaceVariant">#DFE2EB</color>
+    <color name="md_theme_onSurfaceVariant">#43474E</color>
+    <color name="md_theme_outline">#73777F</color>
+    <color name="md_theme_outlineVariant">#C3C7CF</color>
+    <color name="md_theme_inverseSurface">#2E3135</color>
+    <color name="md_theme_inverseOnSurface">#EFF0F7</color>
+    <color name="md_theme_inversePrimary">#9ECAFF</color>
+    <color name="md_theme_surfaceDim">#D8DAE0</color>
+    <color name="md_theme_surfaceBright">#F8F9FF</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F2F3FA</color>
+    <color name="md_theme_surfaceContainer">#ECEEF4</color>
+    <color name="md_theme_surfaceContainerHigh">#E6E8EE</color>
+    <color name="md_theme_surfaceContainerHighest">#E1E2E8</color>
+
+    <!-- Chance of precipitation labels. -->
+    <color name="precipitation">#01579B</color>
+
+    <!-- Current-conditions card backgrounds. All of them keep white text above 4.5:1 contrast. -->
+    <color name="hero_clear_day_start">#0E4C92</color>
+    <color name="hero_clear_day_end">#1A73C8</color>
+    <color name="hero_clear_night_start">#0B1633</color>
+    <color name="hero_clear_night_end">#25386B</color>
+    <color name="hero_cloudy_day_start">#3A5573</color>
+    <color name="hero_cloudy_day_end">#566F8C</color>
+    <color name="hero_cloudy_night_start">#1C2636</color>
+    <color name="hero_cloudy_night_end">#33445A</color>
+    <color name="hero_rain_start">#263849</color>
+    <color name="hero_rain_end">#435A71</color>
+    <color name="hero_thunderstorm_start">#241F3A</color>
+    <color name="hero_thunderstorm_end">#463B66</color>
+    <color name="hero_snow_start">#2F5F82</color>
+    <color name="hero_snow_end">#4A7A9E</color>
+    <color name="hero_fog_start">#46525E</color>
+    <color name="hero_fog_end">#62707C</color>
+    <color name="on_hero">#FFFFFF</color>
+
+    <!-- Temperature range bar in the daily forecast. -->
+    <color name="range_cold">#4FC3F7</color>
+    <color name="range_warm">#FFB74D</color>
 </resources>
